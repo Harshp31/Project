@@ -1,0 +1,323 @@
+[
+ {
+  "id": "j01",
+  "title": "Backend Engineer Intern",
+  "company": "Finovo",
+  "location": "Remote",
+  "skills": [
+   "python",
+   "fastapi",
+   "postgresql",
+   "redis"
+  ],
+  "description": "Build REST APIs in Python with FastAPI, design PostgreSQL schemas and add Redis caching for a payments dashboard."
+ },
+ {
+  "id": "j02",
+  "title": "LLM Engineer Intern",
+  "company": "Textwise",
+  "location": "Bengaluru",
+  "skills": [
+   "python",
+   "llm",
+   "prompt",
+   "engineering",
+   "tool",
+   "use"
+  ],
+  "description": "Build LLM-powered agents that call tools, produce structured JSON outputs and keep conversation memory."
+ },
+ {
+  "id": "j03",
+  "title": "Machine Learning Intern",
+  "company": "VisionAI",
+  "location": "Pune",
+  "skills": [
+   "python",
+   "pytorch",
+   "computer",
+   "vision"
+  ],
+  "description": "Train and evaluate image classification models, run experiments and report metrics."
+ },
+ {
+  "id": "j04",
+  "title": "Search Engineer",
+  "company": "JobLoop",
+  "location": "Remote",
+  "skills": [
+   "python",
+   "elasticsearch",
+   "embeddings",
+   "ranking"
+  ],
+  "description": "Own semantic search over a large changing jobs index using embeddings, hybrid retrieval and learning to rank."
+ },
+ {
+  "id": "j05",
+  "title": "Data Analyst Intern",
+  "company": "RetailX",
+  "location": "Delhi",
+  "skills": [
+   "sql",
+   "excel",
+   "tableau"
+  ],
+  "description": "Write SQL queries, build dashboards and present weekly sales insights to stakeholders."
+ },
+ {
+  "id": "j06",
+  "title": "Frontend Developer Intern",
+  "company": "PixelForge",
+  "location": "Noida",
+  "skills": [
+   "react",
+   "typescript",
+   "css"
+  ],
+  "description": "Build responsive React interfaces with TypeScript and component libraries."
+ },
+ {
+  "id": "j07",
+  "title": "AI Engineer Intern",
+  "company": "Retrievo",
+  "location": "Remote",
+  "skills": [
+   "python",
+   "rag",
+   "embeddings",
+   "vector",
+   "database"
+  ],
+  "description": "Ship RAG pipelines: chunking, embedding, vector search with pgvector and answer generation with citations."
+ },
+ {
+  "id": "j08",
+  "title": "DevOps Intern",
+  "company": "CloudNest",
+  "location": "Hyderabad",
+  "skills": [
+   "docker",
+   "kubernetes",
+   "aws",
+   "ci",
+   "cd"
+  ],
+  "description": "Containerise services with Docker, maintain CI/CD pipelines and deploy to AWS."
+ },
+ {
+  "id": "j09",
+  "title": "Recommendation Systems Engineer",
+  "company": "StreamBox",
+  "location": "Remote",
+  "skills": [
+   "python",
+   "recommender",
+   "personalisation",
+   "ranking"
+  ],
+  "description": "Build personalised ranking and recommendation models using user behaviour and embeddings."
+ },
+ {
+  "id": "j10",
+  "title": "QA Automation Intern",
+  "company": "TestHub",
+  "location": "Gurugram",
+  "skills": [
+   "selenium",
+   "playwright",
+   "postman",
+   "api",
+   "testing"
+  ],
+  "description": "Write automated UI and API tests with Playwright, Selenium and Postman."
+ },
+ {
+  "id": "j11",
+  "title": "Python Backend Developer",
+  "company": "DataBridge",
+  "location": "Noida",
+  "skills": [
+   "python",
+   "django",
+   "sql",
+   "rest",
+   "api"
+  ],
+  "description": "Develop Django REST APIs, optimise SQL queries and write unit tests."
+ },
+ {
+  "id": "j12",
+  "title": "NLP Research Intern",
+  "company": "LangLab",
+  "location": "Remote",
+  "skills": [
+   "python",
+   "nlp",
+   "transformers",
+   "evaluation"
+  ],
+  "description": "Fine-tune transformer models, design evaluation sets and analyse errors."
+ },
+ {
+  "id": "j13",
+  "title": "Agent Platform Engineer",
+  "company": "Orchestra",
+  "location": "Bengaluru",
+  "skills": [
+   "python",
+   "langgraph",
+   "agents",
+   "tool",
+   "calling",
+   "evals"
+  ],
+  "description": "Build reliable multi-step LLM agents with tool calling, tracing and automated evals."
+ },
+ {
+  "id": "j14",
+  "title": "Full Stack Intern",
+  "company": "NextWave",
+  "location": "Remote",
+  "skills": [
+   "nextjs",
+   "react",
+   "node",
+   "postgresql"
+  ],
+  "description": "Build features across Next.js frontend and Node backend with PostgreSQL."
+ },
+ {
+  "id": "j15",
+  "title": "Data Engineer Intern",
+  "company": "PipeLine",
+  "location": "Mumbai",
+  "skills": [
+   "python",
+   "airflow",
+   "sql",
+   "spark"
+  ],
+  "description": "Build ETL pipelines with Airflow and Spark, model warehouse tables in SQL."
+ },
+ {
+  "id": "j16",
+  "title": "Mobile Developer Intern",
+  "company": "AppCraft",
+  "location": "Pune",
+  "skills": [
+   "flutter",
+   "dart",
+   "firebase"
+  ],
+  "description": "Build cross-platform mobile apps with Flutter and Firebase."
+ },
+ {
+  "id": "j17",
+  "title": "Applied Scientist Intern",
+  "company": "MatchMaker",
+  "location": "Remote",
+  "skills": [
+   "python",
+   "embeddings",
+   "ranking",
+   "evaluation",
+   "ndcg"
+  ],
+  "description": "Improve candidate to job matching with embedding models and offline ranking metrics such as nDCG."
+ },
+ {
+  "id": "j18",
+  "title": "Site Reliability Intern",
+  "company": "UpTimely",
+  "location": "Remote",
+  "skills": [
+   "linux",
+   "monitoring",
+   "python",
+   "docker"
+  ],
+  "description": "Monitor production services, write runbooks and automate reliability checks in Python."
+ },
+ {
+  "id": "j19",
+  "title": "Prompt Engineer Intern",
+  "company": "PromptCo",
+  "location": "Remote",
+  "skills": [
+   "prompt",
+   "engineering",
+   "llm",
+   "evaluation",
+   "structured",
+   "outputs"
+  ],
+  "description": "Design prompts and JSON schemas, build LLM evaluation sets and track output quality."
+ },
+ {
+  "id": "j20",
+  "title": "Security Analyst Intern",
+  "company": "SafeNet",
+  "location": "Delhi",
+  "skills": [
+   "networking",
+   "siem",
+   "python"
+  ],
+  "description": "Triage alerts in a SIEM and write Python scripts to automate investigations."
+ },
+ {
+  "id": "j21",
+  "title": "Backend Engineer (Python)",
+  "company": "HireWise",
+  "location": "Remote",
+  "skills": [
+   "python",
+   "fastapi",
+   "celery",
+   "redis",
+   "docker"
+  ],
+  "description": "Build async job pipelines with Celery and Redis, expose FastAPI services and ship with Docker."
+ },
+ {
+  "id": "j22",
+  "title": "Data Scientist Intern",
+  "company": "InsightIQ",
+  "location": "Bengaluru",
+  "skills": [
+   "python",
+   "pandas",
+   "statistics",
+   "ab",
+   "testing"
+  ],
+  "description": "Analyse experiments, build features with Pandas and present A/B test results."
+ },
+ {
+  "id": "j23",
+  "title": "Embedded Systems Intern",
+  "company": "ChipWorks",
+  "location": "Chennai",
+  "skills": [
+   "c",
+   "embedded",
+   "rtos"
+  ],
+  "description": "Write C firmware for microcontrollers and debug hardware interfaces."
+ },
+ {
+  "id": "j24",
+  "title": "GenAI Application Developer",
+  "company": "Spark AI",
+  "location": "Remote",
+  "skills": [
+   "python",
+   "openai",
+   "anthropic",
+   "api",
+   "streaming"
+  ],
+  "description": "Integrate LLM APIs into products, handle streaming, retries and cost tracking."
+ }
+]

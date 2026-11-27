@@ -1,0 +1,10 @@
+[
+ {"id": "c1", "prompt": "My skills: python, llm, prompt, engineering. Assess my fit for job j02.",
+  "expect_tools": ["score_match", "submit_fit_report"], "expect_recommendation": ["apply"]},
+ {"id": "c2", "prompt": "My skills: python, llm. Assess my fit for job j10 (QA automation).",
+  "expect_tools": ["score_match", "submit_fit_report"], "expect_recommendation": ["skip", "apply_after_upskilling"]},
+ {"id": "c3", "prompt": "Find me jobs that use playwright.",
+  "expect_tools": ["search_jobs"], "expect_recommendation": null},
+ {"id": "c4", "prompt": "I only want remote roles from now on.",
+  "expect_tools": ["save_preference"], "expect_recommendation": null}
+]

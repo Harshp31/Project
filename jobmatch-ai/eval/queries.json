@@ -1,0 +1,14 @@
+[
+ {"q": "build LLM agents that call tools and return structured output", "relevant": ["j02", "j13", "j19", "j24"]},
+ {"q": "semantic search over a jobs index with embeddings", "relevant": ["j04", "j07", "j17"]},
+ {"q": "python backend with fastapi and redis", "relevant": ["j01", "j21", "j11"]},
+ {"q": "personalised recommendations and ranking", "relevant": ["j09", "j04", "j17"]},
+ {"q": "RAG pipeline with a vector database", "relevant": ["j07", "j04"]},
+ {"q": "evaluate LLM output quality", "relevant": ["j19", "j13", "j12", "j17"]},
+ {"q": "docker and ci cd deployment", "relevant": ["j08", "j21", "j18"]},
+ {"q": "automated api testing", "relevant": ["j10"]},
+ {"q": "sql dashboards and analysis", "relevant": ["j05", "j22", "j15"]},
+ {"q": "integrate openai or anthropic apis into a product", "relevant": ["j24", "j02", "j13"]},
+ {"q": "train and evaluate transformer models", "relevant": ["j12", "j03"]},
+ {"q": "async job pipelines celery", "relevant": ["j21", "j15"]}
+]
