@@ -1,11 +1,13 @@
 from contextlib import asynccontextmanager
 
+
 from fastapi import FastAPI, Depends
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import text
 
 from app.database.connection import get_db, engine
 from app.database.models import Base, Student
+from app.students.routes import router as students_router
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
@@ -25,6 +27,7 @@ app = FastAPI(
     version="1.0.0"
 )   
 
+app.include_router(students_router)
 
 @app.get("/")
 async def home():
