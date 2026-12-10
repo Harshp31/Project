@@ -1,8 +1,23 @@
+from contextlib import asynccontextmanager
+
 from fastapi import FastAPI, Depends
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import text
 
-from app.database.connection import get_db
+from app.database.connection import get_db, engine
+from app.database.models import Base, Student
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    
+    #Create database tables
+    async with engine.begin() as conn:
+        await conn.run_sync(Base.metadata.create_all)
+        
+        yield
+        
+        #Close Database engine when application shuts down 
+        await engine.dispose()
 
 app = FastAPI(
     title="Student Management API",
